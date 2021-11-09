@@ -1,6 +1,6 @@
 # Overview
 三人麻雀ルールに対応したmjaiサーバ。
-- [三人麻雀用mjai](https://github.com/yuugata/mjai/tree/3p)
+- [yuugata/mjai:3p](https://github.com/yuugata/mjai/tree/3p)
 
 # Policy
 - 雀魂と同じルールとする
