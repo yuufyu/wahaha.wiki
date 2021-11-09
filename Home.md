@@ -1,6 +1,16 @@
 # Overview
 三人麻雀用AIの開発を目的としたプロジェクト
 
+# Content
+- Protocol
+  * [Additional Protocol](../Protocol)
+
+- Repositories
+  project 
+  * [wahaha](../wahaha)
+  * [mjai](../mjai)
+  * [mjlegal](../mjlegal)
+
 # References
 1. [Suphx: Mastering Mahjong with Deep Reinforcement Learning](https://arxiv.org/abs/2003.13590)
 1. [Method for Constructing Artificial Intelligence Player with Abstraction to Markov Decision Processes in Multiplayer Game of Mahjong](https://arxiv.org/abs/1904.07491)
