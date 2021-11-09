@@ -1,2 +1,2 @@
 # Overview
-Mahjong AI for 3-players rule.
+Mahjong AI for 3-player rule.
