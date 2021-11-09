@@ -1,5 +1,5 @@
 # Overview
-三人麻雀用AIの開発を目的としたプロジェクト
+三人麻雀用AI"wahaha"の開発wikiです。
 
 # References
 1. [Suphx: Mastering Mahjong with Deep Reinforcement Learning](https://arxiv.org/abs/2003.13590)
