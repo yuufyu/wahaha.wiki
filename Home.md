@@ -3,13 +3,13 @@
 
 # Content
 - Protocol
-  * [Additional Protocol](../Protocol)
+  * [Additional Protocol](Protocol)
 
 - Repositories
   project 
-  * [wahaha](../wahaha)
-  * [mjai](../mjai)
-  * [mjlegal](../mjlegal)
+  * [wahaha](wahaha)
+  * [mjai](mjai)
+  * [mjlegal](mjlegal)
 
 # References
 1. [Suphx: Mastering Mahjong with Deep Reinforcement Learning](https://arxiv.org/abs/2003.13590)
