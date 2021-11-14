@@ -1,4 +1,4 @@
-# Repositories
+# Overview
 三人麻雀用AI、および、開発環境のリポジトリ
 # wahaha
 ### Overview
