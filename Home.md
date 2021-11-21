@@ -1,6 +1,14 @@
 # Overview
 三人麻雀用AI"[wahaha](https://github.com/yuugata/wahaha)"の開発wikiです。
 
+# Related repositories
+三人麻雀用AI、および、開発環境のリポジトリ 
+- [yuugata/mjai:3p](https://github.com/yuugata/mjai/tree/3p)
+  * 三人麻雀ルールに対応したmjaiサーバ。
+
+- [yuugata/mjlegal](https://github.com/yuugata/mjlegal)
+  * 三人麻雀の合法手生成。
+
 # References
 1. [Suphx: Mastering Mahjong with Deep Reinforcement Learning](https://arxiv.org/abs/2003.13590)
 1. [Method for Constructing Artificial Intelligence Player with Abstraction to Markov Decision Processes in Multiplayer Game of Mahjong](https://arxiv.org/abs/1904.07491)
