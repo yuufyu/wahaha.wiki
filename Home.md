@@ -19,4 +19,5 @@
 1. [critter-mj/Mahjong_Supervised_Learning](https://github.com/critter-mj/Mahjong_Supervised_Learning)
 1. [Equim-chan/akochan-reviewer](https://github.com/Equim-chan/akochan-reviewer)
 1. [MahjongRepository/mahjong](https://github.com/MahjongRepository/mahjong)
+1. [erreurt/MahjongAI](https://github.com/erreurt/MahjongAI)
 1. [Cryolite/kanachan](https://github.com/Cryolite/kanachan)
