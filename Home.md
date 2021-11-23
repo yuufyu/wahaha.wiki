@@ -1,5 +1,5 @@
 # Overview
-三人麻雀用AI"[wahaha](https://github.com/yuugata/wahaha)"の開発wikiです。
+[wahaha](https://github.com/yuugata/wahaha) is a mahjong AI that supports a variant of rules of 3-player Japanese Riichi Mahjong.
 
 # Related repositories
 三人麻雀用AI、および、開発環境のリポジトリ 
