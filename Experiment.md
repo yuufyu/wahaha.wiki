@@ -1,2 +1,2 @@
-# 1.Replication akochan supervised proposal
+# 1.ResNet
 branch resnet_dev
